@@ -10,35 +10,23 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 1821 >>
+<< /Length 1021 >>
 stream
 q
-BT /F2 24 Tf 0.06 0.07 0.09 rg 72 720 Td (GitHub × GoTo — Executive Onsite) Tj ET
+BT /F2 24 Tf 0.06 0.07 0.09 rg 72 720 Td (GitHub × GoTo) Tj ET
 BT /F2 13 Tf 0.96 0.55 0.18 rg 72 696 Td (AGENDA) Tj ET
-BT /F1 11 Tf 0.40 0.44 0.49 rg 72 676 Td (August 13, 2026  ·  GitHub HQ, San Francisco  ·  9:00 AM – 4:00 PM PT) Tj ET
+BT /F1 11 Tf 0.40 0.44 0.49 rg 72 676 Td (August 13, 2026  ·  Montreal, Canada  ·  10:00 AM – 1:00 PM ET) Tj ET
 0.90 0.55 0.18 rg 72 662 468 1.5 re f
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 636 Td (9:00) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 636 Td (Welcome, introductions & objectives) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 610 Td (9:30) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 610 Td (GitHub platform overview & strategy) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 584 Td (10:15) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 584 Td (GitHub Copilot & the AI roadmap) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 558 Td (11:00) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 558 Td (Break) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 532 Td (11:15) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 532 Td (Security & compliance: GHAS, dependency management) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 506 Td (12:00) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 506 Td (Lunch & networking) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 480 Td (1:00) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 480 Td (Hands-on deep dive) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 454 Td (2:30) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 454 Td (Adoption & rollout planning) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 428 Td (3:15) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 428 Td (Break) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 402 Td (3:30) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 402 Td (Q&A and next steps) Tj ET
-BT /F2 12 Tf 0.96 0.55 0.18 rg 72 376 Td (4:00) Tj ET
-BT /F1 12 Tf 0.10 0.12 0.15 rg 160 376 Td (Close) Tj ET
+BT /F2 13 Tf 0.96 0.55 0.18 rg 72 620 Td (9:30 – 10:00 AM) Tj ET
+BT /F1 13 Tf 0.10 0.12 0.15 rg 220 620 Td (Breakfast) Tj ET
+BT /F2 13 Tf 0.96 0.55 0.18 rg 72 586 Td (10:00 – 11:00 AM) Tj ET
+BT /F1 13 Tf 0.10 0.12 0.15 rg 220 586 Td (GitHub Actions) Tj ET
+BT /F2 13 Tf 0.96 0.55 0.18 rg 72 552 Td (11:00 AM – 12:00 PM) Tj ET
+BT /F1 13 Tf 0.10 0.12 0.15 rg 220 552 Td (GitHub GHAS) Tj ET
+BT /F2 13 Tf 0.96 0.55 0.18 rg 72 518 Td (12:00 – 12:15 PM) Tj ET
+BT /F1 13 Tf 0.10 0.12 0.15 rg 220 518 Td (Lunch) Tj ET
+BT /F2 13 Tf 0.96 0.55 0.18 rg 72 484 Td (12:15 – 1:00 PM) Tj ET
+BT /F1 13 Tf 0.10 0.12 0.15 rg 220 484 Td (Copilot) Tj ET
 BT /F1 9 Tf 0.55 0.58 0.62 rg 72 90 Td (Placeholder agenda — edit tools/make_agenda.py or replace agenda.pdf.) Tj ET
 Q
 endstream
@@ -56,10 +44,10 @@ xref
 0000000064 00000 n 
 0000000121 00000 n 
 0000000257 00000 n 
-0000002130 00000 n 
-0000002227 00000 n 
+0000001330 00000 n 
+0000001427 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2329
+1529
 %%EOF

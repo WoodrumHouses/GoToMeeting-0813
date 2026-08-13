@@ -6,22 +6,16 @@ below and re-run:  python tools/make_agenda.py
 """
 import os
 
-TITLE = "GitHub \u00d7 GoTo \u2014 Executive Onsite"
+TITLE = "GitHub \u00d7 GoTo"
 SUBTITLE = "Agenda"
-DATELINE = "August 13, 2026  \u00b7  GitHub HQ, San Francisco  \u00b7  9:00 AM \u2013 4:00 PM PT"
+DATELINE = "August 13, 2026  \u00b7  Montreal, Canada  \u00b7  10:00 AM \u2013 1:00 PM ET"
 
 AGENDA = [
-    ("9:00", "Welcome, introductions & objectives"),
-    ("9:30", "GitHub platform overview & strategy"),
-    ("10:15", "GitHub Copilot & the AI roadmap"),
-    ("11:00", "Break"),
-    ("11:15", "Security & compliance: GHAS, dependency management"),
-    ("12:00", "Lunch & networking"),
-    ("1:00", "Hands-on deep dive"),
-    ("2:30", "Adoption & rollout planning"),
-    ("3:15", "Break"),
-    ("3:30", "Q&A and next steps"),
-    ("4:00", "Close"),
+    ("9:30 \u2013 10:00 AM", "Breakfast"),
+    ("10:00 \u2013 11:00 AM", "GitHub Actions"),
+    ("11:00 AM \u2013 12:00 PM", "GitHub GHAS"),
+    ("12:00 \u2013 12:15 PM", "Lunch"),
+    ("12:15 \u2013 1:00 PM", "Copilot"),
 ]
 
 FOOTER = "Placeholder agenda \u2014 edit tools/make_agenda.py or replace agenda.pdf."
@@ -48,11 +42,11 @@ def build_content() -> bytes:
     # Divider rule
     lines.append(b"0.90 0.55 0.18 rg 72 662 468 1.5 re f")
 
-    y = 636
+    y = 620
     for t, d in AGENDA:
-        lines.append(b"BT /F2 12 Tf 0.96 0.55 0.18 rg 72 %d Td (" % y + esc(t) + b") Tj ET")
-        lines.append(b"BT /F1 12 Tf 0.10 0.12 0.15 rg 160 %d Td (" % y + esc(d) + b") Tj ET")
-        y -= 26
+        lines.append(b"BT /F2 13 Tf 0.96 0.55 0.18 rg 72 %d Td (" % y + esc(t) + b") Tj ET")
+        lines.append(b"BT /F1 13 Tf 0.10 0.12 0.15 rg 220 %d Td (" % y + esc(d) + b") Tj ET")
+        y -= 34
 
     lines.append(b"BT /F1 9 Tf 0.55 0.58 0.62 rg 72 90 Td (" + esc(FOOTER) + b") Tj ET")
     lines.append(b"Q")
